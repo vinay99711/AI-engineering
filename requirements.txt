@@ -2,3 +2,6 @@ numpy>=1.24
 matplotlib>=3.7
 jupyter
 nbformat
+# only used in clearly marked cross-check cells
+scipy>=1.10
+scikit-learn>=1.2
