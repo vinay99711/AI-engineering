@@ -4,7 +4,7 @@ From-scratch notebooks for AI-engineering interview preparation: backpropagation
 
 ## How the notebooks are written
 
-- **Implementations are NumPy.** `scipy` and `scikit-learn` appear only in cross-check cells that are marked as such; `tensorgrad.py` (in `day02-attention-and-gpt`) is the small NumPy autograd engine built in notebook 4, imported by notebooks 5, 6, 8, 11 and 12.
+- **Implementations are NumPy** (notebook 0, the Python prerequisite, uses only the standard library). `scipy` and `scikit-learn` appear only in cross-check cells that are marked as such; `tensorgrad.py` (in `day02-attention-and-gpt`) is the small NumPy autograd engine built in notebook 4, imported by notebooks 5, 6, 8, 11 and 12.
 - **Numbers come from the executed notebook.** Seeds are fixed, so a re-run reproduces the printed outputs. Claims that are not tested in the notebook are labelled in its text.
 - **Notebooks are committed with their outputs**, so they can be read on GitHub without running anything.
 
@@ -17,6 +17,12 @@ jupyter notebook
 
 ## Contents
 
+
+### Day 0 — Python prerequisites
+
+| Notebook | Topic |
+| --- | --- |
+| [0](day00-python-prerequisites/00_python_classes_from_zero.ipynb) | Python classes from zero, using the patterns in Karpathy's micrograd, makemore and nanoGPT videos: `self`, special methods, closures, inheritance, `__call__`, dataclasses |
 
 ### Day 1 — Backpropagation and language models
 
